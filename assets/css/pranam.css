@@ -27,27 +27,30 @@ body.pranam-page {
 /* the video fills the white circle of the frame */
 .pranam-img .pranam-video {
   position: absolute;
-  left: 50%;
-  top: 48.9%;
-  width: 70.5%;
+  left: 51%;
+  top: 48.3%;
+  width: 72%;
   height: auto;
   aspect-ratio: 1 / 1;
   transform: translate(-50%, -50%);
   border-radius: 50%;
-  background: #f6f6f6 url("./../images/pranam-bg-1.png") center / cover no-repeat;
+  background: #fff;
   display: flex;
   justify-content: center;
   align-items: center;
   overflow: hidden;
-  padding-right: 6.25%;
   z-index: 5;
 }
 
+/* same as who-shouldbe-friend: rounded white box inside the disc, 415:464 */
 .pranam-img .pranam-video video {
   width: 90%;
   height: auto;
-  aspect-ratio: 90 / 83;
+  aspect-ratio: 415 / 464;
   object-fit: cover;
+  border-radius: 7.526vw;
+  transform: translateY(-4%);
+  background: #fff;
   -webkit-mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.8) 2%, rgba(0, 0, 0, 0.95) 4%, #000 6%, #000 90%, rgba(0, 0, 0, 0.95) 96%, rgba(0, 0, 0, 0.8) 98%, transparent 100%), linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.8) 2%, rgba(0, 0, 0, 0.95) 4%, #000 6%, #000 90%, rgba(0, 0, 0, 0.95) 96%, rgba(0, 0, 0, 0.8) 98%, transparent 100%);
   -webkit-mask-composite: source-in;
   mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.8) 2%, rgba(0, 0, 0, 0.95) 4%, #000 6%, #000 90%, rgba(0, 0, 0, 0.95) 96%, rgba(0, 0, 0, 0.8) 98%, transparent 100%), linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.8) 2%, rgba(0, 0, 0, 0.95) 4%, #000 6%, #000 90%, rgba(0, 0, 0, 0.95) 96%, rgba(0, 0, 0, 0.8) 98%, transparent 100%);

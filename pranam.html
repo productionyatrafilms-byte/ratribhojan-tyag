@@ -6,7 +6,165 @@
     <title data-lang-key="pranam"></title>
 
     <link rel="stylesheet" href="./assets/css/style.css" />
-    <link rel="stylesheet" href="./assets/css/pranam.css" />
+    <style>
+/* ---- shared pranam frame + home button (from style.css) ---- */
+.pranam-container {
+  position: absolute;
+
+  top: 50% !important;
+  left: 50% !important;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 45vw;
+  height: auto;
+
+  transform: translate(-50%, -50%);
+}
+
+.pranam-container>.pranam-img {
+  position: relative;
+
+  display: block;
+
+  width: 85%;
+  height: auto;
+}
+
+.pranam-container>.pranam-img>img {
+  display: block;
+
+  width: 100%;
+  height: auto;
+}
+
+.pranam-img span {
+  position: absolute;
+
+  top: 0%;
+  left: 50%;
+
+  color: #802922;
+
+  font-family: "BalooRegular", sans-serif;
+  font-size: 3.4vw;
+
+  transform: translateX(-50%);
+
+  z-index: 15;
+}
+
+.pranam-container .home-btn-1 {
+  position: absolute;
+
+  top: 88%;
+  left: 35%;
+
+  width: 15vw;
+  height: auto;
+
+  transform:
+    translateX(-50%) scale(1);
+
+  transition: transform 0.2s ease;
+}
+
+.pranam-container .home-btn-1:hover {
+  transform:
+    translateX(-50%) scale(1.2);
+}
+
+.pranam-container .home-btn-1 img {
+  display: block;
+
+  width: 100%;
+  height: auto;
+}
+
+.home-btn-1 span {
+  position: absolute;
+
+  top: 45%;
+  left: 38%;
+
+  color: #821b00;
+
+  font-family: "BalooRegular", sans-serif;
+  font-size: 2.5vw;
+
+  transform: translateY(-50%);
+
+  z-index: 15;
+}
+
+/* ---- pranam page ---- */
+body.pranam-page {
+  background-image: url("./assets/images/bg-1.png");
+}
+
+.pranam-back {
+  position: absolute;
+  top: 4%;
+  left: 4%;
+  display: block;
+  width: 5vw;
+  height: auto;
+  line-height: 0;
+  transition: transform 0.2s ease;
+  z-index: 50;
+}
+
+.pranam-back:hover {
+  transform: scale(1.1);
+}
+
+.pranam-back img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* the video fills the white circle of the frame */
+.pranam-img .pranam-video {
+  position: absolute;
+  left: 51%;
+  top: 48.3%;
+  width: 72%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 0 0.45vw #802922;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  z-index: 5;
+}
+
+/* same as who-shouldbe-friend: rounded white box inside the disc, 415:464 */
+.pranam-img .pranam-video video {
+  width: 76%;
+  height: auto;
+  aspect-ratio: 415 / 464;
+  object-fit: cover;
+  border-radius: 7.526vw;
+  background: #fff;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.8) 2%, rgba(0, 0, 0, 0.95) 4%, #000 6%, #000 90%, rgba(0, 0, 0, 0.95) 96%, rgba(0, 0, 0, 0.8) 98%, transparent 100%), linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.8) 2%, rgba(0, 0, 0, 0.95) 4%, #000 6%, #000 90%, rgba(0, 0, 0, 0.95) 96%, rgba(0, 0, 0, 0.8) 98%, transparent 100%);
+  -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.8) 2%, rgba(0, 0, 0, 0.95) 4%, #000 6%, #000 90%, rgba(0, 0, 0, 0.95) 96%, rgba(0, 0, 0, 0.8) 98%, transparent 100%), linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.8) 2%, rgba(0, 0, 0, 0.95) 4%, #000 6%, #000 90%, rgba(0, 0, 0, 0.95) 96%, rgba(0, 0, 0, 0.8) 98%, transparent 100%);
+  mask-composite: intersect;
+}
+
+/* home button centred under the frame */
+.pranam-container .home-btn-1 {
+  left: 50%;
+}
+
+    </style>
   </head>
 
   <body class="loaded pranam-page" data-load-sound="pranam">
